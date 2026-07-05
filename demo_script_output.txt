@@ -1,0 +1,19 @@
+Model comparison
+Linear regression    RMSE= 4.77 percentage points | R2=0.744
+Ridge regression     RMSE= 4.60 percentage points | R2=0.753
+Random forest        RMSE= 4.93 percentage points | R2=0.751
+Extra trees          RMSE= 4.12 percentage points | R2=0.801
+Gradient boosting    RMSE= 4.10 percentage points | R2=0.778
+SVR-RBF              RMSE= 4.28 percentage points | R2=0.752
+kNN regression       RMSE= 5.72 percentage points | R2=0.654
+MLP / ANN            RMSE= 7.00 percentage points | R2=-0.528
+
+Best model: Gradient boosting
+
+Predicted dissolution for new formulations
+                     Formulation_ID  Release_1h_pct  Release_2h_pct  Release_4h_pct  Release_8h_pct  Release_12h_pct
+           NEW-A Balanced SR target       28.150807       52.562348       79.066226       92.617337        94.942966
+     NEW-B Low polymer fast release       75.752150       94.717647       99.014969      100.000000        99.231569
+    NEW-C High polymer slow release       21.649495       36.522693       57.930154       79.697429        87.935426
+NEW-D High compression low porosity       22.743366       47.575846       73.868129       89.239584        95.288706
+            NEW-E Fine API high RPM       48.396340       79.390260       89.818442       96.561814        97.007597
